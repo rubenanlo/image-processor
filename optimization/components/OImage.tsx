@@ -1,8 +1,8 @@
-import images from "@/optimization/images.json";
 import { clsx } from "clsx";
 import { CldImage } from "next-cloudinary";
 import Image from "next/image";
-import { useState } from "react";
+import React, { useState } from "react";
+import images from "../images.json";
 
 export default function OImage({
   className,
